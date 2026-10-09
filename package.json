@@ -1,0 +1,26 @@
+{
+  "name": "fireguard-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FireGuard AI - Intelligent Wildfire Risk & Detection Platform",
+  "scripts": {
+    "dev": "npm --prefix frontend run dev",
+    "dev:backend": "npm --prefix backend run dev",
+    "start:backend": "npm --prefix backend run start",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "build": "npm --prefix frontend run build",
+    "start": "npm --prefix frontend run start",
+    "lint": "npm --prefix frontend run lint"
+  },
+  "keywords": [
+    "wildfire",
+    "climate-change",
+    "ai",
+    "risk-prediction",
+    "deep-learning",
+    "yolo"
+  ],
+  "author": "FireGuard AI Team",
+  "license": "ISC"
+}

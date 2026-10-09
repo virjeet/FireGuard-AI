@@ -1,0 +1,36 @@
+{
+  "name": "fireguard-backend",
+  "version": "1.0.0",
+  "description": "FireGuard AI - Node.js + Express REST API Backend",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "seed": "node src/db/seed.js",
+    "test": "node test_alerts_e2e.js && node test_e2e_risk.js",
+    "test:db": "node src/db/testDb.js",
+    "test:phase10": "node test_phase10_e2e.js",
+    "test:alerts": "node test_alerts_e2e.js",
+    "test:risk": "node test_e2e_risk.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "form-data": "^4.0.6",
+    "mongoose": "^9.10.1",
+    "morgan": "^1.10.0",
+    "multer": "^2.4.0",
+    "nanoid": "^5.1.16",
+    "node-fetch": "^3.3.2"
+  },
+  "keywords": [
+    "wildfire",
+    "express",
+    "climate-ai",
+    "rest-api"
+  ],
+  "author": "FireGuard AI Team",
+  "license": "ISC"
+}

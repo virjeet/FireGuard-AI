@@ -1,0 +1,68 @@
+{
+  "modelName": "FireGuard-XGBoost-Risk-v2.0",
+  "algorithm": "XGBoostClassifier",
+  "version": "2.0.0",
+  "dataset": "FSI_WILDFIRE_MERGED_CANDIDATE.csv",
+  "trainingSamples": 96716,
+  "testSamples": 24178,
+  "features": [
+    "temperature",
+    "humidity",
+    "windSpeed",
+    "rainfall",
+    "elevation",
+    "NDVI"
+  ],
+  "featureMedians": {
+    "temperature": 24.86,
+    "humidity": 49.835,
+    "windSpeed": 2.45,
+    "rainfall": 0.0,
+    "elevation": 487.0,
+    "NDVI": 0.5713
+  },
+  "metrics": {
+    "model_name": "XGBoost Classifier",
+    "precision": 0.8513,
+    "recall": 0.9013,
+    "f1": 0.8756,
+    "roc_auc": 0.9432,
+    "brier_score": 0.0942,
+    "confusion_matrix": [
+      [
+        10182,
+        1904
+      ],
+      [
+        1194,
+        10898
+      ]
+    ],
+    "calibration": {
+      "mean_predicted_value": [
+        0.04439324408772839,
+        0.2965148537398908,
+        0.5035876124699544,
+        0.7114689389961169,
+        0.9143008264602407
+      ],
+      "fraction_of_positives": [
+        0.03419536707929893,
+        0.22546782291191236,
+        0.4795213989875748,
+        0.7375455650060754,
+        0.9385388018653593
+      ]
+    }
+  },
+  "shapImportance": {
+    "humidity": 1.6068,
+    "temperature": 0.6696,
+    "NDVI": 0.3851,
+    "windSpeed": 0.3035,
+    "elevation": 0.2268,
+    "rainfall": 0.2006
+  },
+  "trainedAt": "2026-10-09T18:34:51.860830+00:00",
+  "disclaimer": "Trained on real Forest Survey of India (FSI) wildfire candidate dataset. Decision-support prototype. Do not use as sole operational basis for emergency evacuation."
+}

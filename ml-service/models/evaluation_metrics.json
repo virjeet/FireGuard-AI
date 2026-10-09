@@ -1,0 +1,131 @@
+{
+  "dataset_summary": {
+    "total_rows": 120894,
+    "train_rows": 96716,
+    "test_rows": 24178,
+    "features_used": [
+      "temperature",
+      "humidity",
+      "windSpeed",
+      "rainfall",
+      "elevation",
+      "NDVI"
+    ],
+    "target": "target",
+    "split_strategy": "GroupShuffleSplit (grouped by event_group / Source_Fire_Event_ID, test_size=0.20, seed=42)"
+  },
+  "models": {
+    "baseline_logistic_regression": {
+      "model_name": "Baseline Logistic Regression",
+      "precision": 0.7696,
+      "recall": 0.7808,
+      "f1": 0.7752,
+      "roc_auc": 0.8557,
+      "brier_score": 0.154,
+      "confusion_matrix": [
+        [
+          9259,
+          2827
+        ],
+        [
+          2650,
+          9442
+        ]
+      ],
+      "calibration": {
+        "mean_predicted_value": [
+          0.11254585858343914,
+          0.29328358471887733,
+          0.5008246777907773,
+          0.7063724420860492,
+          0.8849233509481939
+        ],
+        "fraction_of_positives": [
+          0.06854103343465046,
+          0.34708276797829035,
+          0.5866224766495932,
+          0.6923957856161246,
+          0.8657675016056519
+        ]
+      }
+    },
+    "random_forest": {
+      "model_name": "Random Forest Classifier",
+      "precision": 0.8313,
+      "recall": 0.8918,
+      "f1": 0.8605,
+      "roc_auc": 0.9304,
+      "brier_score": 0.1058,
+      "confusion_matrix": [
+        [
+          9897,
+          2189
+        ],
+        [
+          1308,
+          10784
+        ]
+      ],
+      "calibration": {
+        "mean_predicted_value": [
+          0.053460393576355,
+          0.29715280667783645,
+          0.5030165361670081,
+          0.7120276496469229,
+          0.887409653114968
+        ],
+        "fraction_of_positives": [
+          0.026786934536012028,
+          0.22209257098405288,
+          0.49438609199565375,
+          0.7380593262946205,
+          0.9302079194808635
+        ]
+      }
+    },
+    "xgboost": {
+      "model_name": "XGBoost Classifier",
+      "precision": 0.8513,
+      "recall": 0.9013,
+      "f1": 0.8756,
+      "roc_auc": 0.9432,
+      "brier_score": 0.0942,
+      "confusion_matrix": [
+        [
+          10182,
+          1904
+        ],
+        [
+          1194,
+          10898
+        ]
+      ],
+      "calibration": {
+        "mean_predicted_value": [
+          0.04439324408772839,
+          0.2965148537398908,
+          0.5035876124699544,
+          0.7114689389961169,
+          0.9143008264602407
+        ],
+        "fraction_of_positives": [
+          0.03419536707929893,
+          0.22546782291191236,
+          0.4795213989875748,
+          0.7375455650060754,
+          0.9385388018653593
+        ]
+      }
+    }
+  },
+  "selected_production_model": "xgboost",
+  "shap_feature_importance": {
+    "humidity": 1.6068,
+    "temperature": 0.6696,
+    "NDVI": 0.3851,
+    "windSpeed": 0.3035,
+    "elevation": 0.2268,
+    "rainfall": 0.2006
+  },
+  "timestamp": "2026-10-09T18:34:51.861050+00:00"
+}

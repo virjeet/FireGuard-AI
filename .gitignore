@@ -1,0 +1,48 @@
+# Dependencies
+node_modules/
+*/node_modules/
+.pnp
+.pnp.js
+
+# Build outputs
+.next/
+*/.next/
+out/
+build/
+dist/
+
+# Environment and secrets (CRITICAL: Never commit secrets)
+.env
+.env*.local
+*.env
+backend/.env
+frontend/.env
+ml-service/.env
+!.env.example
+!*/.env.example
+
+# Python
+__pycache__/
+*/__pycache__/
+*/*/__pycache__/
+*.py[cod]
+*$py.class
+.Python
+env/
+venv/
+.venv/
+*/.venv/
+*.egg-info/
+.pytest_cache/
+
+# Large Raw Raster / Batch Download Directories (6GB+)
+APPEEARS_NDVI/
+AppEEARS_NDVI_1000_coordinate_batches/
+
+# Logs & temp
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+Thumbs.db
