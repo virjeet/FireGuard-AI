@@ -6,7 +6,7 @@
 
 ---
 
-## 🏛️ System Architecture
+## System Architecture
 
 ```text
 Next.js 16 (Turbopack) ────> Express.js Backend (:5000) ────> FastAPI ML Microservice (:8000)
@@ -83,5 +83,5 @@ npm run start
 FireGuard AI is an emergency decision-support prototype. SHAP values explain model feature contributions and do not establish scientific causality. Detections and projections require human verification by accredited forest division officers.
 =======
 # FireGuard-AI
-remove 10 words FireGuard AI is an AI-powered platform combining wildfire risk prediction, fire detection, geospatial mapping, and environmental analytics. It provides explainable insights, incident management, spread simulations, and alerts for faster disaster response.
+FireGuard AI is an AI-powered platform combining wildfire risk prediction, fire detection, geospatial mapping, and environmental analytics. It provides explainable insights, incident management, spread simulations, and alerts for faster disaster response.
 >>>>>>> 538d4153e3d4366211524ae2a9cfe63f28ec57d3
