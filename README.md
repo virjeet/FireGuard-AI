@@ -22,7 +22,7 @@ Interactive Risk Map        (Incidents, Alerts, History)     (Trained on 120,894
 
 ---
 
-## 🚀 Quick Start Guide
+## Quick Start Guide
 
 ### 1. Prerequisites
 - Node.js 18+ & npm
@@ -58,7 +58,7 @@ npm run start
 
 ---
 
-## 🌲 AI & Machine Learning Highlights
+## AI & Machine Learning Highlights
 
 - **Dataset**: 120,894 records from the **Forest Survey of India (FSI)** wildfire candidate database.
 - **Model**: Gradient Boosted Decision Trees (XGBoost) evaluated with spatial-temporal group splitting (`GroupShuffleSplit`).
@@ -70,7 +70,7 @@ npm run start
 
 ---
 
-## 📍 Demonstration Sectors
+## Demonstration Sectors
 - **Dungarpur & Southern Aravallis** (Rajasthan, India)
 - **Similipal Tiger Reserve & Mayurbhanj** (Odisha, India)
 - **Garhwal & Kumaon Himalayan Foothills** (Uttarakhand, India)
@@ -79,7 +79,7 @@ npm run start
 
 ---
 
-## ⚖️ Scientific Disclaimer
+## Scientific Disclaimer
 FireGuard AI is an emergency decision-support prototype. SHAP values explain model feature contributions and do not establish scientific causality. Detections and projections require human verification by accredited forest division officers.
 =======
 # FireGuard-AI
